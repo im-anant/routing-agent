@@ -32,6 +32,8 @@ Switching to self-consistency (comparing two independent answers) worked better,
 This isn't a perfect gate — occasional false-positive escalations still occur (e.g. simple math questions sometimes escalate unnecessarily due to short answers having little text to compare), and some subjective questions still stay local. We view this as a reasonable, explainable first-pass heuristic rather than a fully solved problem.
 
 ## Project structure
+
+```
 routing-agent/
 ├── main.py              # FastAPI app, exposes /solve and /health
 ├── router.py             # Core routing logic + confidence gate
@@ -44,6 +46,7 @@ routing-agent/
 ├── Dockerfile
 ├── requirements.txt
 └── .env                  # API keys (not committed — see .env.example)
+```
 
 ## Running it
 
